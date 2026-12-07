@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Widgets</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_title">Тема</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="palette_title">Палитра</string>
+    <string name="palette_graphite_gold">Графит и золото</string>
+    <string name="palette_mono">Чёрно-белая</string>
+    <string name="palette_red_black">Красно-чёрная</string>
+    <string name="palette_red_white">Красно-белая</string>
+    <string name="palette_moss">Мох и песок</string>
+    <string name="language_title">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_ru" translatable="false">Русский</string>
+    <string name="language_en" translatable="false">English</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_local_data">Расписание и настройки хранятся только на этом устройстве. Интернет приложению не нужен.</string>
+    <string name="onboarding_title">Настроим расписание под тебя</string>
+    <string name="onboarding_local">Это мини-регистрация только на устройстве. Аккаунт, почта и пароль не нужны.</string>
+    <string name="role_school">Ученик</string>
+    <string name="role_student">Студент</string>
+    <string name="field_name">Имя</string>
+    <string name="field_class">Класс</string>
+    <string name="field_letter">Буква класса</string>
+    <string name="field_course">Курс</string>
+    <string name="field_group">Группа</string>
+    <string name="required_fields">Заполни все обязательные поля</string>
+    <string name="continue_action">Продолжить</string>
+    <string name="local_notice">Данные профиля и расписание хранятся локально на этом устройстве.</string>
+    <string name="settings">Настройки</string>
+    <string name="hello">Привет, %1$s</string>
+    <string name="copy_next_day">Копировать на следующий день</string>
+    <string name="empty_day">На этот день занятий пока нет</string>
+    <string name="empty_hint">Нажми +, чтобы добавить первое занятие</string>
+    <string name="edit_profile">Изменить профиль</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+    <string name="room_label">Кабинет: %1$s</string>
+    <string name="break_label">Перемена: %1$d мин.</string>
+    <string name="new_lesson">Новое занятие</string>
+    <string name="edit_lesson">Изменить занятие</string>
+    <string name="subject">Предмет / дисциплина</string>
+    <string name="room">Кабинет / аудитория</string>
+    <string name="start">Начало</string>
+    <string name="end">Конец</string>
+    <string name="break_duration">Длительность перемены</string>
+    <string name="minutes">%1$d мин</string>
+    <string name="invalid_lesson">Проверь название и время в формате ЧЧ:ММ</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="back">Назад</string>
+    <string name="course_display">%1$s курс · %2$s</string>
+<string name="widget_compact_name">Компактный виджет</string><string name="widget_day_name">Расписание дня</string><string name="widget_minimal_name">Минималистичный виджет</string><string name="widget_week_name">Расписание недели</string><string name="widget_no_lessons">Нет ближайших занятий</string><string name="widget_empty">Нет занятий</string><string name="widget_unavailable">Расписание недоступно</string><string name="limit_lessons">В день можно добавить не больше 10 занятий.</string><string name="time_conflict">Время занятия пересекается с другим.</string><string name="copy_target_not_empty">Следующий день уже заполнен. Сначала очисти его.</string></resources>
